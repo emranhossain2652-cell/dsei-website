@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSEI CST Lab Facilities & Issues Tracker</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-blue-900 text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex justify-between items-center h-16">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <img src="images/logo.png" alt="Logo" class="h-10">
+                <span class="font-bold text-lg">
+                    DSEI CST Lab Tracker
+                </span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-yellow-300">Home</a>
+                <a href="about.html" class="hover:text-yellow-300">About</a>
+                <a href="facilities.html" class="hover:text-yellow-300">Facilities</a>
+                <a href="issues.html" class="hover:text-yellow-300">Issues</a>
+                <a href="feedback.html" class="hover:text-yellow-300">Feedback</a>
+                <a href="contact.html" class="hover:text-yellow-300">Contact</a>
+            </div>
+
+            <!-- Mobile Button -->
+            <button id="menu-btn" class="md:hidden text-2xl">
+                ☰
+            </button>
+
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden pb-4">
+
+            <a href="index.html" class="block py-2">Home</a>
+            <a href="about.html" class="block py-2">About</a>
+            <a href="facilities.html" class="block py-2">Facilities</a>
+            <a href="issues.html" class="block py-2">Issues</a>
+            <a href="feedback.html" class="block py-2">Feedback</a>
+            <a href="contact.html" class="block py-2">Contact</a>
+
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="relative" class="text-5xl font-bold mb-4 animate-pulse">
+        
+
+        <img src="images/lab.jpng.jpg"
+             alt="Lab Image"
+             class="w-full h-[500px] object-cover">
+
+        <div class="absolute inset-0 bg-black/60 flex items-center justify-center">
+
+            <div class="text-center text-white px-4">
+
+               <h1 class="text-4xl md:text-6xl font-bold mb-4">
+    DSEI CST Lab Facilities & Issues Tracker
+</h1>
+
+<p class="text-lg md:text-2xl mb-6">
+    Monitor Facilities, Report Issues & Improve Lab Experience
+</p>
+
+                <a href="issues.html"
+                   class="bg-red-600 px-6 py-3 rounded-lg font-semibold hover:bg-red-700">
+                   Report Issue
+                </a>
+
+                <a href="feedback.html"
+                   class="bg-green-600 px-6 py-3 rounded-lg font-semibold hover:bg-green-700 ml-3">
+                   Give Feedback
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+    <section class="bg-blue-900 text-white py-10">
+
+        <div class="container mx-auto">
+
+            <div class="grid md:grid-cols-4 gap-6 text-center">
+
+                <div>
+                    <h2 class="text-4xl font-bold">50+</h2>
+                    <p>Computers</p>
+                </div>
+
+                <div>
+                    <h2 class="text-4xl font-bold">300+</h2>
+                    <p>Students</p>
+                </div>
+
+                <div>
+                    <h2 class="text-4xl font-bold">10+</h2>
+                    <p>Software Tools</p>
+                </div>
+
+                <div>
+                    <h2 class="text-4xl font-bold">95%</h2>
+                    <p>Satisfaction Rate</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="py-12 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+
+        <h2 class="text-4xl font-bold text-center text-blue-900 mb-10">
+            Lab Dashboard
+        </h2>
+
+        <div class="grid md:grid-cols-4 gap-6">
+
+            <div class="bg-white p-6 rounded-xl shadow text-center">
+                <h3 class="text-4xl font-bold text-blue-900">50+</h3>
+                <p>Total Computers</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow text-center">
+                <h3 class="text-4xl font-bold text-red-600">12</h3>
+                <p>Reported Issues</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow text-center">
+                <h3 class="text-4xl font-bold text-green-600">8</h3>
+                <p>Solved Issues</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow text-center">
+                <h3 class="text-4xl font-bold text-yellow-500">35</h3>
+                <p>Feedback Received</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-white">
+
+        <div class="container mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center text-blue-900 mb-6">
+                About Our CST Lab
+            </h2>
+
+            <p class="text-center text-gray-700 max-w-4xl mx-auto">
+                The Computer Science and Technology (CST) Laboratory at
+                Dagonbhuiyan Science and Engineering Institute provides students
+                with practical learning opportunities in programming,
+                networking, database management, and software development.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Facilities -->
+    <section class="py-16 bg-gray-100">
+
+        <div class="container mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center text-blue-900 mb-10">
+                Lab Facilities
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-xl mb-2">💻 Modern Computers</h3>
+                    <p>Computers for practical and project work.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-xl mb-2">🌐 Internet Access</h3>
+                    <p>High-speed internet for learning and research.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-xl mb-2">📚 Project Support</h3>
+                    <p>Facilities for assignments and final projects.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+     <script>
+const menuBtn = document.getElementById("menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
+
+menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+});
+</script>
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-8">
+
+        <div class="text-center">
+
+            <img src="images/logo.png"
+                 alt="Logo"
+                 class="h-20 mx-auto mb-3">
+
+            <h3 class="text-2xl font-bold">
+                DSEI CST Lab Facilities & Issues Tracker
+            </h3>
+
+            <p class="mt-2">
+                Dagonbhuiyan Science & Engineering Institute
+            </p>
+
+            <p class="mt-2">
+                © 2026 All Rights Reserved
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Issues Report - DSEI CST Lab Tracker</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-blue-900 text-white">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+
+            <div class="flex items-center gap-3">
+                <img src="images/logo.png" alt="Logo" class="h-12">
+                <h1 class="font-bold text-xl">DSEI CST Lab Tracker</h1>
+            </div>
+
+            <div class="space-x-5">
+                <a href="index.html" class="hover:text-yellow-300">Home</a>
+                <a href="about.html" class="hover:text-yellow-300">About</a>
+                <a href="facilities.html" class="hover:text-yellow-300">Facilities</a>
+                <a href="issues.html" class="text-yellow-300 font-bold">Issues</a>
+                <a href="feedback.html" class="hover:text-yellow-300">Feedback</a>
+                <a href="contact.html" class="hover:text-yellow-300">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-red-600 text-white py-16">
+        <div class="text-center">
+            <h1 class="text-5xl font-bold">Report Lab Issues</h1>
+            <p class="mt-4 text-lg">
+                Submit any laboratory problem for quick resolution
+            </p>
+        </div>
+    </section>
+
+    <!-- Issue Form -->
+    <section class="py-16">
+        <div class="max-w-3xl mx-auto bg-white shadow-lg rounded-lg p-8">
+
+            <h2 class="text-3xl font-bold text-center text-red-600 mb-8">
+                Issue Report Form
+            </h2>
+
+            <form>
+
+                <div class="mb-4">
+                    <label class="block font-semibold mb-2">
+                        Student Name
+                    </label>
+                    <input type="text"
+                           placeholder="Enter your name"
+                           class="w-full border rounded-lg p-3">
+                </div>
+
+                <div class="mb-4">
+                    <label class="block font-semibold mb-2">
+                        Student ID
+                    </label>
+                    <input type="text"
+                           placeholder="Enter your ID"
+                           class="w-full border rounded-lg p-3">
+                </div>
+
+                <div class="mb-4">
+                    <label class="block font-semibold mb-2">
+                        Computer Number
+                    </label>
+                    <input type="text"
+                           placeholder="Example: PC-05"
+                           class="w-full border rounded-lg p-3">
+                </div>
+
+                <div class="mb-4">
+                    <label class="block font-semibold mb-2">
+                        Issue Type
+                    </label>
+
+                    <select class="w-full border rounded-lg p-3">
+                        <option>Select Issue</option>
+                        <option>Computer Not Working</option>
+                        <option>Internet Problem</option>
+                        <option>Keyboard Problem</option>
+                        <option>Mouse Problem</option>
+                        <option>Software Missing</option>
+                        <option>Projector Problem</option>
+                        <option>Power Problem</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block font-semibold mb-2">
+                        Problem Description
+                    </label>
+
+                    <textarea rows="5"
+                              placeholder="Describe the issue..."
+                              class="w-full border rounded-lg p-3 resize-none"></textarea>
+                </div>
+
+                <button type="submit"
+                        class="bg-red-600 text-white px-8 py-3 rounded-lg hover:bg-red-700">
+                    Submit Report
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Common Issues -->
+    <section class="pb-16">
+        <div class="container mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-center mb-8">
+                Common Lab Issues
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <div class="bg-white shadow rounded-lg p-5">
+                    💻 Computer Not Working
+                </div>
+
+                <div class="bg-white shadow rounded-lg p-5">
+                    🌐 Slow Internet Connection
+                </div>
+
+                <div class="bg-white shadow rounded-lg p-5">
+                    ⌨️ Keyboard or Mouse Problem
+                </div>
+
+                <div class="bg-white shadow rounded-lg p-5">
+                    🖥 Software Installation Issue
+                </div>
+
+                <div class="bg-white shadow rounded-lg p-5">
+                    📽 Projector Problem
+                </div>
+
+                <div class="bg-white shadow rounded-lg p-5">
+                    ⚡ Power Supply Problem
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-8">
+
+        <div class="text-center">
+
+            <img src="images/logo.png"
+                 alt="Logo"
+                 class="h-20 mx-auto mb-3">
+
+            <h3 class="text-2xl font-bold">
+                DSEI CST Lab Facilities & Issues Tracker
+            </h3>
+
+            <p>Dagonbhuiyan Science & Engineering Institute</p>
+
+            <p class="mt-2">
+                © 2026 All Rights Reserved
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
